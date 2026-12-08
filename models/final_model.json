@@ -1,0 +1,9 @@
+{
+  "model": "RandomForestClassifier",
+  "n_estimators": 300,
+  "min_samples_leaf": 20,
+  "class_weight": "balanced",
+  "random_state": 42,
+  "threshold": 0.45,
+  "trained_on": "data/processed/train.csv"
+}
